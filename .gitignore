@@ -1,0 +1,12 @@
+# Private GPG key (never commit this!)
+*.key
+*.gpg.key
+private.key
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# Build artifacts
+*.deb.tmp
